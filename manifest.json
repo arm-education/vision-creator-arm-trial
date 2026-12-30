@@ -1,0 +1,64 @@
+[
+  {
+    "id": "circle-64",
+    "file": "images/circle-64.png",
+    "partition": "development",
+    "label": 0,
+    "seed": null,
+    "sha256": "98f4baae9403167651464deb0481e206daa9e5fd6ff5ea9c564a9afd80864e90",
+    "shape": [
+      64,
+      64,
+      3
+    ],
+    "description": "Centred circle; foreground RGB [220,220,220], background [20,20,20].",
+    "provenance": "Procedurally generated for this course; no external image source",
+    "rights": "Course-generated synthetic teaching data"
+  },
+  {
+    "id": "square-64",
+    "file": "images/square-64.png",
+    "partition": "development",
+    "label": 1,
+    "seed": null,
+    "sha256": "206e63d0200a514d7fa7ab38ecfb7f1183a56dc67304e5bd8ae48a57a6e6065a",
+    "shape": [
+      64,
+      64,
+      3
+    ],
+    "description": "Centred square; foreground RGB [220,220,220], background [20,20,20].",
+    "provenance": "Procedurally generated for this course; no external image source",
+    "rights": "Course-generated synthetic teaching data"
+  },
+  {
+    "id": "colour-patch",
+    "file": "images/colour-patch.png",
+    "partition": "development",
+    "label": null,
+    "seed": null,
+    "sha256": "9d863e0193d9da9bcdd078cdd4b9459185f10f75f878abdf9b171104e65c9e34",
+    "shape": [
+      2,
+      2,
+      3
+    ],
+    "description": "Two by two RGB patch: red, green; blue, orange. Not a valid shape label.",
+    "provenance": "Procedurally generated for this course; no external image source",
+    "rights": "Course-generated synthetic teaching data"
+  },
+  {
+    "id": "missing",
+    "file": "missing.png",
+    "partition": "invalid",
+    "label": null,
+    "description": "Missing file; no previous result may be reused"
+  },
+  {
+    "id": "text-file",
+    "file": "not-an-image.txt",
+    "partition": "invalid",
+    "label": null,
+    "description": "Text file, not a PNG"
+  }
+]

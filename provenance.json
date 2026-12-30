@@ -1,0 +1,12 @@
+{
+  "activity": "CRE-06-03 connected application, trial for CRE-06-04 target run",
+  "origin": "Completed author reference, not learner submission",
+  "model_sha256": "43d776e74c7badb55fc60545c79942367a624dbb48f34d4d0271f3265530b8c8",
+  "inputs": "Subset of existing Creator development/invalid fixtures; no final-test data",
+  "source_package_sha256": "b566e99b519367ea1c374faf683f900c168e3c80654899ff2ab36a2a6ecf321a",
+  "adaptations": [
+    "Completed six marked placeholders in existing Creator scaffolds",
+    "Native lab adapter retains original load/prepare/model decode/infer functions; excludes browser-only runtime descriptions and unrelated training utilities",
+    "Python 3.12 on Ubuntu 24.04 Arm with NumPy 2.2.6/Pillow 11.3.0; proposed PyTorch/OpenCV environment not qualified"
+  ]
+}
